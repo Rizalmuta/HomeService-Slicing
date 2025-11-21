@@ -12,7 +12,7 @@ class HomeService extends StatelessWidget {
     },
     {
       "image": "Assets/images/cartton.png",
-      "name": "cartton",
+      "name": "budi",
       "price": "Rp 180.000",
       "rate": "4.8 (95 reviews)",
     },
